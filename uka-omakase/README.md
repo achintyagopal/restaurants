@@ -105,3 +105,9 @@ _Main Course: Nigiri Experience._ Torched barracuda (kamasu) topped with wasabi 
 _Main Course: Nigiri Experience._ Lean bluefin tuna, marinated in soy sauce.
 
 **Notes:** Even softer than the bonito, with a stronger tuna taste. Flavorful — maybe the best akami I've had. The soy sauce marinade may be why the flavor was so good.
+
+### 9. Spanish mackerel nigiri
+
+![Course 9](photos/09-spanish-mackerel-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ Spanish mackerel topped with ginger and chive.
