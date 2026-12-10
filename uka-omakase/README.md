@@ -90,8 +90,10 @@ _Main Course: Nigiri Experience._ Hokkaido sea scallop.
 
 **Notes:** Yuzu pepper flavor on top.
 
-### 7. Barracuda nigiri
+### 7. Barracuda (kamasu) nigiri
 
 ![Course 7](photos/07-barracuda-nigiri.jpg)
 
-_Main Course: Nigiri Experience._ Barracuda topped with wasabi stems.
+_Main Course: Nigiri Experience._ Torched barracuda (kamasu) topped with wasabi stems.
+
+**Notes:** You can taste the torching.
