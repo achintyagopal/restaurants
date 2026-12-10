@@ -56,6 +56,8 @@ _Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi
 
 _Starters: Sashimi Selection._ Adult yellowtail with truffle cream, truffle oil and shaved truffle, served alongside wagyu tartare with wasabi nori and a side of bok choy.
 
+**Notes:** The wasabi nori had a strong wasabi taste and was awesome.
+
 ### 3. Japanese grouper nigiri
 
 ![Course 3](photos/03-grouper-nigiri.jpg)
