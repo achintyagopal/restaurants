@@ -33,6 +33,12 @@ Pale golden drink served in a hobnail glass with a straw.
 
 **Notes:** Fairly neutral and not very sweet, like a plum soda.
 
+### Yuzu sake (my drink)
+
+![Yuzu sake](photos/drink-yuzu-sake.jpg)
+
+Cloudy yuzu sake served chilled from a frosted bottle and poured into a small ceramic bowl.
+
 ## Courses
 
 ### 1. Japanese sea bream & yellowtail with tomato dressing
