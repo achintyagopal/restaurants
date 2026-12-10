@@ -111,3 +111,11 @@ _Main Course: Nigiri Experience._ Lean bluefin tuna, marinated in soy sauce.
 ![Course 9](photos/09-spanish-mackerel-nigiri.jpg)
 
 _Main Course: Nigiri Experience._ Spanish mackerel topped with ginger and chive.
+
+### 10. Chutoro with fresh truffle nigiri
+
+![Course 10](photos/10-chutoro-truffle-nigiri.jpg)
+
+![Course 10 being prepared at the counter](photos/10-chutoro-truffle-prep.jpg)
+
+_Main Course: Nigiri Experience._ Chutoro topped with fresh truffle.
