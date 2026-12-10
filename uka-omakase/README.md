@@ -37,7 +37,7 @@ Pale golden drink served in a hobnail glass with a straw.
 
 ![Yuzu sake](photos/drink-yuzu-sake.jpg)
 
-Sakari yuzu sake, cloudy, from a frosted bottle and poured into a small ceramic bowl.
+Sakari yuzu sake, cloudy, served chilled from a frosted bottle and poured into a small ceramic bowl.
 
 ## Courses
 
@@ -54,7 +54,7 @@ _Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi
 
 ![Course 2](photos/02-adult-yellowtail-wagyu-tartare.jpg)
 
-_Starters: Sashimi Selection._ Adult yellowtail with truffle cream and truffle oil, served alongside wagyu tartare with wasabi nori and a side of bok choy.
+_Starters: Sashimi Selection._ Adult yellowtail with truffle cream, truffle oil and shaved truffle, served alongside wagyu tartare with wasabi nori and a side of bok choy.
 
 **Notes:** The wasabi nori had a strong wasabi taste and was awesome.
 
