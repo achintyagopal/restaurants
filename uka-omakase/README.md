@@ -98,10 +98,10 @@ _Main Course: Nigiri Experience._ Torched barracuda (kamasu) topped with wasabi 
 
 **Notes:** You can taste the torching.
 
-### 8. Bluefin lean tuna nigiri
+### 8. Bluefin lean tuna (akami) nigiri
 
 ![Course 8](photos/08-bluefin-lean-tuna-nigiri.jpg)
 
 _Main Course: Nigiri Experience._ Lean bluefin tuna.
 
-**Notes:** Even softer than the bonito, with a stronger tuna taste.
+**Notes:** Even softer than the bonito, with a stronger tuna taste. Flavorful — maybe the best akami I've had.
