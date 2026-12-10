@@ -6,6 +6,14 @@
 
 _Notes coming as the meal progresses._
 
+## Drinks
+
+### Plum Mist (wife's drink)
+
+![Plum Mist](photos/drink-plum-mist.jpg)
+
+Pale golden drink served in a hobnail glass with a straw.
+
 ## Courses
 
 ### 1. Japanese sea bream & yellowtail with tomato dressing
