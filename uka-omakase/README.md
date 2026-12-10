@@ -31,11 +31,15 @@
 
 Pale golden drink served in a hobnail glass with a straw.
 
+**Notes:** Fairly neutral and not very sweet, like a plum soda.
+
 ## Courses
 
 ### 1. Japanese sea bream & yellowtail with tomato dressing
 
 ![Course 1](photos/01-sea-bream-yellowtail.jpg)
 
-_Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi with a tomato dressing, topped with microgreens and finished with a green herb oil.
+_Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi with a tomato dressing, topped with microgreens and red seaweed, and finished with a green herb oil.
+
+**Notes:** The green sauce had a really strong flavor.
 
