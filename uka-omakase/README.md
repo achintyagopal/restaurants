@@ -103,3 +103,5 @@ _Main Course: Nigiri Experience._ Torched barracuda (kamasu) topped with wasabi 
 ![Course 8](photos/08-bluefin-lean-tuna-nigiri.jpg)
 
 _Main Course: Nigiri Experience._ Lean bluefin tuna.
+
+**Notes:** Even softer than the bonito.
