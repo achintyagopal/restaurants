@@ -146,7 +146,7 @@ _Main Course: Uka Don 3in1, served together._ Uni, ikura and sablefish over nood
 
 ![Course 16](photos/16-chopped-tuna-handroll.jpg)
 
-_Main Course: Handroll._ Chopped tuna handroll.
+_Main Course: Handroll._ Chopped tuna handroll with fried onion inside.
 
 ### 17. Miso soup
 
