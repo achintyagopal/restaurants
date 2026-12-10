@@ -102,6 +102,6 @@ _Main Course: Nigiri Experience._ Torched barracuda (kamasu) topped with wasabi 
 
 ![Course 8](photos/08-bluefin-lean-tuna-nigiri.jpg)
 
-_Main Course: Nigiri Experience._ Lean bluefin tuna.
+_Main Course: Nigiri Experience._ Lean bluefin tuna, marinated in soy sauce.
 
-**Notes:** Even softer than the bonito, with a stronger tuna taste. Flavorful — maybe the best akami I've had.
+**Notes:** Even softer than the bonito, with a stronger tuna taste. Flavorful — maybe the best akami I've had. The soy sauce marinade may be why the flavor was so good.
