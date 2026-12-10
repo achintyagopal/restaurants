@@ -61,3 +61,5 @@ _Starters: Sashimi Selection._ Adult yellowtail with truffle cream, truffle oil 
 ![Course 3](photos/03-grouper-nigiri.jpg)
 
 _Main Course: Nigiri Experience._ Grouper from Japan, finished with sea salt, lime zest and lemon juice.
+
+**Notes:** Strong citrusy flavor. Tender, though not super soft.
