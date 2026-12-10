@@ -8,4 +8,11 @@ _Notes coming as the meal progresses._
 
 ## Courses
 
-<!-- Each course: photo + description -->
+### 1. Sashimi salad
+
+![Course 1](photos/01-sashimi-salad.jpg)
+
+Sliced white fish and what looks like scallop, topped with microgreens, with thin radish/cucumber slices, a bright green herb oil, and an orange sauce.
+
+_Your notes: TBD_
+
