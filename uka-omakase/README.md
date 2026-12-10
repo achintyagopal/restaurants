@@ -33,11 +33,11 @@ Pale golden drink served in a hobnail glass with a straw.
 
 **Notes:** Fairly neutral and not very sweet, like a plum soda.
 
-### Yuzu sake (my drink)
+### Sakari yuzu sake (my drink)
 
 ![Yuzu sake](photos/drink-yuzu-sake.jpg)
 
-Cloudy yuzu sake served chilled from a frosted bottle and poured into a small ceramic bowl.
+Sakari yuzu sake, cloudy, served chilled from a frosted bottle and poured into a small ceramic bowl.
 
 ## Courses
 
