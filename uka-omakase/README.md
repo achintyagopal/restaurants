@@ -142,6 +142,12 @@ _Main Course: Nigiri Experience._ Seared otoro topped with sturgeon caviar.
 
 _Main Course: Uka Don 3in1, served together._ Uni, ikura and sablefish over noodles with sesame sauce.
 
+### 16. Chopped tuna handroll
+
+![Course 16](photos/16-chopped-tuna-handroll.jpg)
+
+_Main Course: Handroll._ Chopped tuna handroll.
+
 ### 17. Miso soup
 
 ![Course 17, covered](photos/17-soup-covered.jpg)
