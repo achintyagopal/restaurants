@@ -155,3 +155,9 @@ _Main Course: Handroll._ Chopped tuna handroll with fried onion inside.
 ![Course 17](photos/17-soup.jpg)
 
 _Main Course: Soup._ Miso soup with tofu and seaweed, served in a lidded bowl.
+
+### 18. Cheesecake, matcha ice cream & matcha mochi
+
+![Course 18](photos/18-dessert.jpg)
+
+_Desserts._ Cheesecake with matcha ice cream and matcha mochi.
