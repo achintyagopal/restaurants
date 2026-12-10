@@ -65,3 +65,9 @@ _Starters: Sashimi Selection._ Adult yellowtail with truffle cream, truffle oil 
 _Main Course: Nigiri Experience._ Grouper from Japan, finished with sea salt, lime zest and lemon juice.
 
 **Notes:** Strong citrusy flavor. Tender, though not super soft.
+
+### 4. Golden tail snapper nigiri
+
+![Course 4](photos/04-golden-tail-snapper-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ Golden tail snapper, skin-side seared and lightly glazed, topped with shiso.
