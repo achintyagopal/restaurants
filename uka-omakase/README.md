@@ -81,3 +81,9 @@ _Main Course: Nigiri Experience._ Golden tail snapper topped with shiso.
 _Main Course: Nigiri Experience._ Bonito (baby tuna) topped with homemade seaweed paste.
 
 **Notes:** Thicker piece than usual for tuna, which brings out more tuna flavor. Soft but lean, maybe because it's a baby tuna.
+
+### 6. Hokkaido sea scallop nigiri
+
+![Course 6](photos/06-hokkaido-scallop-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ Hokkaido sea scallop.
