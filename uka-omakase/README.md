@@ -4,7 +4,24 @@
 
 ## Overview
 
-_Notes coming as the meal progresses._
+- **Menu:** Uka Omakase VIP, 18 courses
+- **Price:** $99 per guest
+
+## Menu
+
+![Menu](photos/menu.jpg)
+
+**Starters**
+- 1–2. Sashimi Selection: Premium Seasonal Cuts
+
+**Main Course**
+- 3–12. Nigiri Experience
+- 13–15. Uka Don 3in1, served together
+- 16. Handroll
+- 17. Soup
+
+**Desserts**
+- 18. Cheesecake & Ice Cream with Dried Figs
 
 ## Drinks
 
@@ -20,5 +37,5 @@ Pale golden drink served in a hobnail glass with a straw.
 
 ![Course 1](photos/01-sea-bream-yellowtail.jpg)
 
-Japanese sea bream (madai) and yellowtail sashimi with a tomato dressing, topped with microgreens and finished with a green herb oil.
+_Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi with a tomato dressing, topped with microgreens and finished with a green herb oil.
 
