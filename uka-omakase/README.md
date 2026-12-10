@@ -127,3 +127,7 @@ _Main Course: Nigiri Experience._ Chutoro topped with fresh truffle.
 ![Course 11](photos/11-king-salmon-nigiri.jpg)
 
 _Main Course: Nigiri Experience._ Lightly seared king salmon from New Zealand with yuzu miso sauce.
+
+### 12. Otoro with sturgeon caviar nigiri
+
+_Main Course: Nigiri Experience._ Otoro topped with sturgeon caviar.
