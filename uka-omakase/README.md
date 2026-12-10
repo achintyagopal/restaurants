@@ -49,3 +49,9 @@ _Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi
 
 **Notes:** The green sauce had a really strong flavor.
 
+
+### 2. Wild cod with truffle & wagyu tartare
+
+![Course 2](photos/02-wild-cod-wagyu-tartare.jpg)
+
+_Starters: Sashimi Selection._ Wild cod with truffle cream, truffle oil and shaved truffle, served alongside wagyu tartare with wasabi nori and a side of bok choy.
