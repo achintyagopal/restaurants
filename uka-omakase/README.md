@@ -79,3 +79,5 @@ _Main Course: Nigiri Experience._ Golden tail snapper topped with shiso.
 ![Course 5](photos/05-bonito-nigiri.jpg)
 
 _Main Course: Nigiri Experience._ Bonito (baby tuna) topped with homemade seaweed paste.
+
+**Notes:** Thicker piece than usual for tuna, which brings out more tuna flavor. Soft but lean, maybe because it's a baby tuna.
