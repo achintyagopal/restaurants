@@ -89,3 +89,9 @@ _Main Course: Nigiri Experience._ Bonito (baby tuna) topped with homemade seawee
 _Main Course: Nigiri Experience._ Hokkaido sea scallop.
 
 **Notes:** Yuzu pepper flavor on top.
+
+### 7. Barracuda nigiri
+
+![Course 7](photos/07-barracuda-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ Barracuda topped with wasabi stems.
