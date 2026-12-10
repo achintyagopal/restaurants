@@ -119,3 +119,5 @@ _Main Course: Nigiri Experience._ Spanish mackerel topped with ginger and chive.
 ![Course 10 being prepared at the counter](photos/10-chutoro-truffle-prep.jpg)
 
 _Main Course: Nigiri Experience._ Chutoro topped with fresh truffle.
+
+**Notes:** Buttery, but I liked the flavor of the akami better. The truffle almost tasted like chocolate.
