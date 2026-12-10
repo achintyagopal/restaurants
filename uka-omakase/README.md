@@ -130,4 +130,6 @@ _Main Course: Nigiri Experience._ Lightly seared king salmon from New Zealand wi
 
 ### 12. Otoro with sturgeon caviar nigiri
 
+![Course 12](photos/12-otoro-caviar-nigiri.jpg)
+
 _Main Course: Nigiri Experience._ Seared otoro topped with sturgeon caviar.
