@@ -8,11 +8,9 @@ _Notes coming as the meal progresses._
 
 ## Courses
 
-### 1. Sashimi salad
+### 1. Japanese sea bream & yellowtail with tomato dressing
 
-![Course 1](photos/01-sashimi-salad.jpg)
+![Course 1](photos/01-sea-bream-yellowtail.jpg)
 
-Sliced white fish and what looks like scallop, topped with microgreens, with thin radish/cucumber slices, a bright green herb oil, and an orange sauce.
-
-_Your notes: TBD_
+Japanese sea bream (madai) and yellowtail sashimi with a tomato dressing, topped with microgreens and finished with a green herb oil.
 
