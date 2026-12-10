@@ -73,3 +73,9 @@ _Main Course: Nigiri Experience._ Grouper from Japan, finished with sea salt, li
 _Main Course: Nigiri Experience._ Golden tail snapper topped with shiso.
 
 **Notes:** Much softer fish than the grouper.
+
+### 5. Bonito (baby tuna) nigiri
+
+![Course 5](photos/05-bonito-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ Bonito (baby tuna) topped with homemade seaweed paste.
