@@ -39,6 +39,12 @@ Pale golden drink served in a hobnail glass with a straw.
 
 Sakari yuzu sake, cloudy, served chilled from a frosted bottle and poured into a small ceramic bowl.
 
+### Strawberry green tea
+
+![Strawberry green tea](photos/drink-strawberry-green-tea.jpg)
+
+Yamamotoyama strawberry green tea, which we both had.
+
 ## Courses
 
 ### 1. Japanese sea bream & yellowtail with tomato dressing
