@@ -97,3 +97,9 @@ _Main Course: Nigiri Experience._ Hokkaido sea scallop.
 _Main Course: Nigiri Experience._ Torched barracuda (kamasu) topped with wasabi stems.
 
 **Notes:** You can taste the torching.
+
+### 8. Bluefin lean tuna nigiri
+
+![Course 8](photos/08-bluefin-lean-tuna-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ Lean bluefin tuna.
