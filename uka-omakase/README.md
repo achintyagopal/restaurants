@@ -55,3 +55,9 @@ _Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi
 ![Course 2](photos/02-adult-yellowtail-wagyu-tartare.jpg)
 
 _Starters: Sashimi Selection._ Adult yellowtail with truffle cream, truffle oil and shaved truffle, served alongside wagyu tartare with wasabi nori and a side of bok choy.
+
+### 3. Japanese grouper nigiri
+
+![Course 3](photos/03-grouper-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ Grouper from Japan, finished with sea salt, lime zest and lemon juice.
