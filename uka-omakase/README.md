@@ -45,7 +45,7 @@ Sakari yuzu sake, cloudy, served chilled from a frosted bottle and poured into a
 
 ![Course 1](photos/01-sea-bream-yellowtail.jpg)
 
-_Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi with a tomato dressing, topped with microgreens and red seaweed, and finished with a green herb oil.
+_Starters: Sashimi Selection._ Japanese sea bream (madai) and yellowtail sashimi with a tomato dressing, topped with microgreens and red seaweed, and finished with drops of a green chive and olive oil sauce.
 
 **Notes:** The green sauce had a really strong flavor.
 
