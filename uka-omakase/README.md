@@ -141,3 +141,11 @@ _Main Course: Nigiri Experience._ Seared otoro topped with sturgeon caviar.
 ![Courses 13–15](photos/13-15-uka-don.jpg)
 
 _Main Course: Uka Don 3in1, served together._ Uni, ikura and sablefish over noodles with sesame sauce.
+
+### 17. Soup
+
+![Course 17, covered](photos/17-soup-covered.jpg)
+
+![Course 17](photos/17-soup.jpg)
+
+_Main Course: Soup._ Served in a lidded bowl.
