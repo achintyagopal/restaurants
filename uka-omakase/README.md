@@ -121,3 +121,9 @@ _Main Course: Nigiri Experience._ Spanish mackerel topped with ginger and chive.
 _Main Course: Nigiri Experience._ Chutoro topped with fresh truffle.
 
 **Notes:** Buttery, but I liked the flavor of the akami better. The truffle almost tasted like chocolate.
+
+### 11. King salmon nigiri
+
+![Course 11](photos/11-king-salmon-nigiri.jpg)
+
+_Main Course: Nigiri Experience._ King salmon with yuzu miso sauce.
