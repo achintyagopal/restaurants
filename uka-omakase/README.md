@@ -71,3 +71,5 @@ _Main Course: Nigiri Experience._ Grouper from Japan, finished with sea salt, li
 ![Course 4](photos/04-golden-tail-snapper-nigiri.jpg)
 
 _Main Course: Nigiri Experience._ Golden tail snapper, lightly glazed, topped with shiso.
+
+**Notes:** Much softer fish than the grouper.
