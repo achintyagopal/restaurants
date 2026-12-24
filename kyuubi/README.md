@@ -121,3 +121,9 @@ Chu-toro with pickled wasabi.
 Torched otoro topped with caviar.
 
 **Notes:** The salt of the caviar was nice, but the chu-toro was deeper.
+
+### 9. Hotate (scallop)
+
+![Course 9](photos/09-hotate.jpg)
+
+Scallop with lime juice and black sea salt.
