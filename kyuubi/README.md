@@ -159,3 +159,7 @@ Torched unagi with truffle paste, wrapped in nori.
 Torched wagyu.
 
 **Notes:** Maybe a little tough, and not at the fatty level of wagyu. The rice was really the stronger flavor of the two components.
+
+### 14. Hand roll
+
+![Course 14](photos/14-hand-roll.jpg)
