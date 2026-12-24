@@ -85,3 +85,9 @@ Akami with soy sauce (not marinated in it).
 _Seasonal-Course._ Striped bass with yuzu pepper.
 
 **Notes:** Strong yuzu pepper taste, like the yuzu paste we bought at a Japanese grocery.
+
+### 5. Ebi-Uni
+
+![Course 5](photos/05-ebi-uni.jpg)
+
+Sweet shrimp with uni.
