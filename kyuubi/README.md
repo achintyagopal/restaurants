@@ -8,6 +8,8 @@
 - **Ordered:** 14-course omakase with the Super Add (unlimited house sake)
 - **Price:** $69 omakase + $30 Super Add
 
+![Holiday chalkboard at the counter](photos/chalkboard.jpg)
+
 ## Menu
 
 ![Menu](photos/menu.jpg)
@@ -93,3 +95,11 @@ _Seasonal-Course._ Striped bass with yuzu pepper.
 Sweet shrimp with uni.
 
 **Notes:** Could really taste the uni, which isn't always a given. Sometimes the other flavors overwhelm it.
+
+### 6. Spanish mackerel
+
+![Course 6](photos/06-spanish-mackerel.jpg)
+
+![Course 6 being prepared at the counter](photos/06-spanish-mackerel-prep.jpg)
+
+Spanish mackerel with scallion and pink salt.
