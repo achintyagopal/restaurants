@@ -7,6 +7,7 @@
 
 - **Ordered:** 14-course omakase with the Super Add (unlimited house sake)
 - **Price:** $69 omakase + $30 Super Add
+- **Favorites:** Chu-toro and uni
 
 ![Holiday chalkboard at the counter](photos/chalkboard.jpg)
 
