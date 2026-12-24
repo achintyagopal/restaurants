@@ -149,3 +149,5 @@ Torched black cod with crunchy garlic.
 ![Course 12](photos/12-unagi.jpg)
 
 Unagi with truffle paste, wrapped in nori.
+
+**Notes:** The truffle was stronger here than on the madai.
