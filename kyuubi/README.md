@@ -135,3 +135,5 @@ Scallop with lime juice and black sea salt.
 ![Course 10](photos/10-gindara.jpg)
 
 Torched black cod with crunchy garlic.
+
+**Notes:** It all came together, and the torching worked better here than on the mackerel. The garlic added a meaningful component to the overall profile.
