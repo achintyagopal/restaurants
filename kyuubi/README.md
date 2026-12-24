@@ -69,3 +69,7 @@ _Chef-Special Appetizer._ Yellowtail with yuzu sauce and scallions.
 Madai with lemon juice and truffle salt.
 
 **Notes:** The truffle is nice and subtle, but you can still taste it.
+
+### 3. Akami
+
+![Course 3](photos/03-akami.jpg)
