@@ -150,4 +150,4 @@ Torched black cod with crunchy garlic.
 
 Torched unagi with truffle paste, wrapped in nori.
 
-**Notes:** The truffle was stronger here than on the madai, but in a good way: the torched eel seems to blend well with it.
+**Notes:** The truffle was stronger here than on the madai, but in a good way: the torched eel seems to blend well with it. Unagi is usually torched at fancier places, but the truffle is a unique addition that others lack.
