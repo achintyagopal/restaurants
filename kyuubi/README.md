@@ -5,7 +5,7 @@
 
 ## Overview
 
-- **Ordered:** 14-course omakase with the Super Add
+- **Ordered:** 14-course omakase with the Super Add (unlimited house sake)
 - **Price:** $69 omakase + $30 Super Add
 
 ## Menu
@@ -49,6 +49,10 @@
 - One bite kyuubi (wagyu + otoro + uni + caviar): $25
 
 ## Drinks
+
+### House sake
+
+Unlimited house sake, included with the Super Add.
 
 ## Courses
 
