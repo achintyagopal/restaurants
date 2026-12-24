@@ -5,7 +5,48 @@
 
 ## Overview
 
+- **Ordered:** 14-course omakase with the Super Add
+- **Price:** $69 omakase + $30 Super Add
+
 ## Menu
+
+![Menu](photos/menu.jpg)
+
+**Omakase: 14 courses, $69** (individual prices as listed)
+
+1. Chef-Special Appetizer: $12
+2. Madai: $7
+3. Akami: $9
+4. Seasonal-Course: $9
+5. Ebi-Uni: $12
+6. Spanish Mackerel: $7
+7. Chu-Toro: $12
+8. Otoro: $13
+9. Hotate: $8
+10. Gindara: $8
+11. King Salmon: $8
+12. Unagi: $9
+13. Wagyu: $13
+14. Hand Roll: $8
+
+**Super Add: $30** (unlimited house sake or one glass of wine, plus)
+
+- Wagyu
+- Hokkaido uni
+- Hamachi (yellowtail)
+
+**Unlimited house sake:** $18
+
+**Chef-Special**
+
+- Wagyu Uni: $15
+- Wagyu Uni Hand Roll: $23
+- Hokkaido Uni (Sea Urchin): $13
+- Salmon Hand Roll: $12
+- Eel Hand Roll: $12
+- Tuna Hand Roll: $15
+- Scallop Hand Roll: $15
+- One bite kyuubi (wagyu + otoro + uni + caviar): $25
 
 ## Drinks
 
@@ -15,4 +56,4 @@
 
 ![Course 1](photos/01-yellowtail-yuzu.jpg)
 
-_Appetizer._ Yellowtail with yuzu sauce and scallions.
+_Chef-Special Appetizer._ Yellowtail with yuzu sauce and scallions.
