@@ -117,3 +117,5 @@ Chu-toro with pickled wasabi.
 ### 8. Otoro
 
 ![Course 8](photos/08-otoro.jpg)
+
+Torched otoro topped with caviar.
