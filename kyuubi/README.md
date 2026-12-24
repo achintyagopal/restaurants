@@ -141,3 +141,5 @@ Torched black cod with crunchy garlic.
 ### 11. King salmon
 
 ![Course 11](photos/11-king-salmon.jpg)
+
+**Notes:** The rice was a little warmer here. It had been lukewarm for all the earlier pieces.
