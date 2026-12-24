@@ -119,3 +119,5 @@ Chu-toro with pickled wasabi.
 ![Course 8](photos/08-otoro.jpg)
 
 Torched otoro topped with caviar.
+
+**Notes:** The salt of the caviar was nice, but the chu-toro was deeper.
