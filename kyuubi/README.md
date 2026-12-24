@@ -100,6 +100,6 @@ Sweet shrimp with uni.
 
 ![Course 6](photos/06-spanish-mackerel.jpg)
 
-![Course 6 being prepared at the counter](photos/06-spanish-mackerel-prep.jpg)
+![Course 6 being torched at the counter](photos/06-spanish-mackerel-prep.jpg)
 
-Spanish mackerel with scallion and pink salt.
+Torched Spanish mackerel with scallion and pink salt.
