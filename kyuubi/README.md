@@ -91,3 +91,5 @@ _Seasonal-Course._ Striped bass with yuzu pepper.
 ![Course 5](photos/05-ebi-uni.jpg)
 
 Sweet shrimp with uni.
+
+**Notes:** Could really taste the uni, which isn't always a given. Sometimes the other flavors overwhelm it.
