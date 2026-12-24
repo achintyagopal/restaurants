@@ -77,3 +77,9 @@ Madai with lemon juice and truffle salt.
 Akami with soy sauce (not marinated in it).
 
 **Notes:** Super soft and melty.
+
+### 4. Striped bass
+
+![Course 4](photos/04-striped-bass.jpg)
+
+_Seasonal-Course._ Striped bass with yuzu pepper.
