@@ -178,6 +178,8 @@ Served together.
 
 Hokkaido uni wrapped in nori, topped with wasabi.
 
+**Notes:** Strong flavored. Loving how flavorful the uni is here too, like in the ebi-uni.
+
 ### Wagyu
 
 Same as the wagyu in course 13.
