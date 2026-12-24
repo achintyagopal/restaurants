@@ -148,6 +148,6 @@ Torched black cod with crunchy garlic.
 
 ![Course 12](photos/12-unagi.jpg)
 
-Unagi with truffle paste, wrapped in nori.
+Torched unagi with truffle paste, wrapped in nori.
 
-**Notes:** The truffle was stronger here than on the madai.
+**Notes:** The truffle was stronger here than on the madai, but in a good way: the torched eel seems to blend well with it.
