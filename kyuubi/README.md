@@ -103,3 +103,5 @@ Sweet shrimp with uni.
 ![Course 6 being torched at the counter](photos/06-spanish-mackerel-prep.jpg)
 
 Torched Spanish mackerel with scallion and pink salt.
+
+**Notes:** Didn't care for this one. The torching reads a little burnt. The mackerel was really soft, but it wasn't fishy the way mackerel tends to be, which I like.
