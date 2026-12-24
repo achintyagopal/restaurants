@@ -57,3 +57,9 @@
 ![Course 1](photos/01-yellowtail-yuzu.jpg)
 
 _Chef-Special Appetizer._ Yellowtail with yuzu sauce and scallions.
+
+### 2. Madai
+
+![Course 2](photos/02-madai.jpg)
+
+Madai with lemon juice and truffle salt.
