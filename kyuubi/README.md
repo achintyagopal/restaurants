@@ -176,8 +176,12 @@ Served together.
 
 ### Hokkaido uni
 
+Hokkaido uni wrapped in nori, topped with wasabi.
+
 ### Wagyu
 
 Same as the wagyu in course 13.
 
 ### Hamachi (yellowtail)
+
+Hamachi topped with scallion.
