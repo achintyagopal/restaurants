@@ -178,4 +178,6 @@ Served together.
 
 ### Wagyu
 
+Same as the wagyu in course 13.
+
 ### Hamachi (yellowtail)
