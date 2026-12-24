@@ -185,3 +185,5 @@ Same as the wagyu in course 13.
 ### Hamachi (yellowtail)
 
 Hamachi topped with scallion.
+
+**Notes:** Soft, but sadly not a strong fish flavor.
