@@ -127,3 +127,5 @@ Torched otoro topped with caviar.
 ![Course 9](photos/09-hotate.jpg)
 
 Scallop with lime juice and black sea salt.
+
+**Notes:** The salt really adds, surprisingly especially for the rice. The lime is nice and less strong than yuzu tends to be.
