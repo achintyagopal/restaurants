@@ -73,3 +73,7 @@ Madai with lemon juice and truffle salt.
 ### 3. Akami
 
 ![Course 3](photos/03-akami.jpg)
+
+Akami with soy sauce (not marinated in it).
+
+**Notes:** Super soft and melty.
