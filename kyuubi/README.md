@@ -160,6 +160,8 @@ Torched wagyu.
 
 **Notes:** Maybe a little tough, and not at the fatty level of wagyu. The rice was really the stronger flavor of the two components.
 
-### 14. Hand roll
+### 14. Tuna hand roll
 
 ![Course 14](photos/14-hand-roll.jpg)
+
+_Hand Roll._ Tuna hand roll with crunchy onion on top.
