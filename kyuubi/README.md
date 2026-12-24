@@ -142,4 +142,4 @@ Torched black cod with crunchy garlic.
 
 ![Course 11](photos/11-king-salmon.jpg)
 
-**Notes:** Really soft and buttery. The rice was a little warmer here, which I liked better. It had been lukewarm for all the earlier pieces.
+**Notes:** Really soft and buttery, but kinda standard for salmon at these fancier places. The rice was a little warmer here, which I liked better. It had been lukewarm for all the earlier pieces.
