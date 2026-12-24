@@ -104,4 +104,4 @@ Sweet shrimp with uni.
 
 Torched Spanish mackerel with scallion and pink salt.
 
-**Notes:** Didn't care for this one. The torching reads a little burnt. The mackerel was really soft, but it wasn't fishy the way mackerel tends to be, which I like.
+**Notes:** Didn't care for this one. The torching reads a little burnt. The mackerel was really soft, but it was missing the usual mackerel fishiness, which I enjoy.
