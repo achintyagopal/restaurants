@@ -105,3 +105,9 @@ Sweet shrimp with uni.
 Torched Spanish mackerel with scallion and pink salt.
 
 **Notes:** Didn't care for this one. The torching reads a little burnt. The mackerel was really soft, but it was missing the usual mackerel fishiness, which I enjoy.
+
+### 7. Chu-toro
+
+![Course 7](photos/07-chutoro.jpg)
+
+Chu-toro with pickled wasabi.
