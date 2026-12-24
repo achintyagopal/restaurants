@@ -129,3 +129,9 @@ Torched otoro topped with caviar.
 Scallop with lime juice and black sea salt.
 
 **Notes:** The salt really adds, surprisingly especially for the rice. The lime is nice and less strong than yuzu tends to be.
+
+### 10. Gindara (black cod)
+
+![Course 10](photos/10-gindara.jpg)
+
+Torched black cod with crunchy garlic.
