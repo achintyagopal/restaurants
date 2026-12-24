@@ -111,3 +111,5 @@ Torched Spanish mackerel with scallion and pink salt.
 ![Course 7](photos/07-chutoro.jpg)
 
 Chu-toro with pickled wasabi.
+
+**Notes:** Really amazing. Could deeply taste the fattiness of the chu-toro, and loved the taste of the fat in this one. The wasabi added a little, but not too much.
