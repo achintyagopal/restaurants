@@ -1,7 +1,7 @@
 # Kyuubi
 
 **Location:** East Village, New York  
-**Date visited:** _TBD_
+**Date visited:** 2026-12-23
 
 ## Overview
 
