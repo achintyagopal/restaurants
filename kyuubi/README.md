@@ -83,3 +83,5 @@ Akami with soy sauce (not marinated in it).
 ![Course 4](photos/04-striped-bass.jpg)
 
 _Seasonal-Course._ Striped bass with yuzu pepper.
+
+**Notes:** Strong yuzu pepper taste, like the yuzu paste we bought at a Japanese grocery.
