@@ -167,3 +167,15 @@ Torched wagyu.
 _Hand Roll._ Tuna hand roll with crunchy onion on top.
 
 **Notes:** A lot better than the hand roll at Uka Omakase, I think because it had a bit more wasabi. Having the onion on top made the crunch stand out, and maybe the onion mixing with the wasabi made it spicy, which is cool.
+
+## Super Add
+
+![Super Add: Hokkaido uni, wagyu and hamachi](photos/super-add.jpg)
+
+Served together.
+
+### Hokkaido uni
+
+### Wagyu
+
+### Hamachi (yellowtail)
